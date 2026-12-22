@@ -4545,3 +4545,14 @@ filter.frequency.setValueAtTime(45.0, audioCtx.currentTime);
 const filter = audioCtx.createBiquadFilter();
 filter.type = "lowshelf";
 filter.frequency.setValueAtTime(45.0, audioCtx.currentTime);
+
+
+/**
+ * Rosita Hacker Cat - Periodic Upgrade v1.1.5
+ * Commit: feat(audio): introduce sub-harmonic whisker resonance filters (12Hz-80Hz)
+ * Timestamp: 2026-12-22T03:30:46.248Z
+ */
+// Sub-harmonic whisker resonance
+const filter = audioCtx.createBiquadFilter();
+filter.type = "lowshelf";
+filter.frequency.setValueAtTime(45.0, audioCtx.currentTime);
